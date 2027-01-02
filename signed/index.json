@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "serial": 56,
-  "issued": 1798824398,
-  "expires": 1799429198,
-  "generated": 1798824398,
+  "serial": 57,
+  "issued": 1798897640,
+  "expires": 1799502440,
+  "generated": 1798897639,
   "apps": [
     {
       "id": "wonderlandos.rsh",
@@ -307,7 +307,7 @@
   ],
   "revoked": {
     "url": "https://cdn.wolos.org/plugins/revoked.json",
-    "sha256": "8a608083c26327bac76e30eb92c29b323f41ae0bb756cb4937d330063f54c22b",
-    "serial": 56
+    "sha256": "176988e084f6d9b975b73c0bb7be7cb71f6c546514303c77e82f682480e9f144",
+    "serial": 57
   }
 }
